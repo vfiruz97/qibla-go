@@ -14,6 +14,7 @@
 import 'package:qibla_go_client/src/protocol/analytics/analytics_event_input.dart'
     as _io41fdcy;
 import 'package:serverpod_client/serverpod_client.dart' as _isc;
+
 import 'analytics/analytics_event_input.dart' as _i7agsfz9;
 import 'support/support_challenge.dart' as _iti73b7j;
 import 'support/support_submit_result.dart' as _ian8tpl6;

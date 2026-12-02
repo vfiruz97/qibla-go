@@ -15,6 +15,7 @@ import 'package:qibla_go_server/src/generated/analytics/analytics_event_input.da
     as _ij72q2bz;
 import 'package:serverpod/protocol.dart' as _isp;
 import 'package:serverpod/serverpod.dart' as _is;
+
 import 'analytics/analytics_event.dart' as _i69cfam9;
 import 'analytics/analytics_event_input.dart' as _i7agsfz9;
 import 'support/support_challenge.dart' as _iti73b7j;
@@ -62,6 +63,11 @@ class Protocol extends _is.DatabaseSerializationManager
       );
 
   static List<_isp.TableDefinition> get targetTableDefinitions => [
+    ..._ownTableDefinitions,
+    ..._isp.Protocol.targetTableDefinitions,
+  ];
+
+  static List<_isp.TableDefinition> get _ownTableDefinitions => [
     _isp.TableDefinition(
       name: 'analytics_event',
       dartName: 'AnalyticsEvent',
@@ -259,7 +265,6 @@ class Protocol extends _is.DatabaseSerializationManager
       ],
       managed: true,
     ),
-    ..._isp.Protocol.targetTableDefinitions,
   ];
 
   static String? getClassNameFromObjectJson(dynamic data) =>
@@ -433,6 +438,9 @@ class Protocol extends _is.DatabaseSerializationManager
   @override
   List<_isp.TableDefinition> getTargetTableDefinitions() =>
       targetTableDefinitions;
+
+  @override
+  List<_isp.TableDefinition> getOwnTableDefinitions() => _ownTableDefinitions;
 
   @override
   String getModuleName() => 'qibla_go';

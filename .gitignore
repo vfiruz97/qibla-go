@@ -23,3 +23,5 @@ build/
 
 # Golden test failure artifacts
 qibla_go_flutter/test/goldens/failures/
+# Widget Preview related
+.widget_preview/

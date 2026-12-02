@@ -4,7 +4,7 @@ description: Qibla Go backend. Serves prayer-time data for offline sync; no user
 # homepage: https://www.example.com
 
 environment:
-  sdk: '^3.12.2'
+  sdk: '^3.14.0'
 
 resolution: workspace
 

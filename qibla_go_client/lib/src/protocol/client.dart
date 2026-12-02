@@ -11,6 +11,7 @@
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
 import 'dart:async' as _ida;
+
 import 'package:http/http.dart' as _i85jenna;
 import 'package:qibla_go_client/src/protocol/analytics/analytics_event_input.dart'
     as _io41fdcy;
@@ -19,6 +20,7 @@ import 'package:qibla_go_client/src/protocol/support/support_challenge.dart'
 import 'package:qibla_go_client/src/protocol/support/support_submit_result.dart'
     as _iiq4zk6w;
 import 'package:serverpod_client/serverpod_client.dart' as _isc;
+
 import 'protocol.dart' as _il2as5qe;
 
 /// Anonymous usage events from the app. Write-only: nothing reads them back

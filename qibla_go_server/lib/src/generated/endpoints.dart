@@ -13,6 +13,7 @@
 import 'package:qibla_go_server/src/generated/analytics/analytics_event_input.dart'
     as _ij72q2bz;
 import 'package:serverpod/serverpod.dart' as _is;
+
 import '../analytics/analytics_endpoint.dart' as _iowd1mgi;
 import '../health/health_endpoint.dart' as _id9paj9q;
 import '../support/support_endpoint.dart' as _iqxms0ns;
@@ -20,6 +21,11 @@ import '../support/support_endpoint.dart' as _iqxms0ns;
 class Endpoints extends _is.EndpointDispatch {
   @override
   void initializeEndpoints(_is.Server server) {
+    initializeOwnEndpoints(server);
+  }
+
+  @override
+  void initializeOwnEndpoints(_is.Server server) {
     var endpoints = <String, _is.Endpoint>{
       'analytics': _iowd1mgi.AnalyticsEndpoint()
         ..initialize(
